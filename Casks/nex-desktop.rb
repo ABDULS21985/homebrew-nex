@@ -2,7 +2,7 @@ cask "nex-desktop" do
   version "0.10.0-native.11"
   sha256 "b07118cb6240dbb4e7934e770a49742554252bff371f72cb1cad6f74ea3a5f7a"
 
-  url "https://veyndnex.com/downloads/v0.9.0-beta.2/NexDesktop-#{version}-universal.dmg"
+  url "https://veyndnex.com/downloads/v0.9.0-beta.3/NexDesktop-#{version}-universal.dmg"
   name "Nex Desktop"
   desc "Native macOS Apple Virtualization.framework desktop runtime for NexEngine"
   homepage "https://docs.veyndnex.com/desktop"

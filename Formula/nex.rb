@@ -1,26 +1,26 @@
 class Nex < Formula
   desc "NexEngine container, Compose, and AI sandbox CLI"
   homepage "https://veyndnex.com"
-  version "0.9.0-beta.2"
+  version "0.9.0-beta.3"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://veyndnex.com/downloads/v#{version}/nex-engine_darwin_arm64.tar.gz"
-      sha256 "390dd983fe5635afac8679537db4acfb7086536553b76f976d49a010d183a188"
+      sha256 "69865024bfbdd499332b8fe5a9d3001f8666a668c5f613b24e5113346bec464c"
     else
       url "https://veyndnex.com/downloads/v#{version}/nex-engine_darwin_amd64.tar.gz"
-      sha256 "2cbffa712c035054e2e8c07cd887cb0c310c9559ca27e7228f98b4eaa5160d1f"
+      sha256 "35056cc380c1c4c66e3a267d4ae3b79363cb8c65a26389276ee9a74b4e91e7d9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://veyndnex.com/downloads/v#{version}/nex-engine_linux_arm64.tar.gz"
-      sha256 "670a2b427526362d4241fdf0ff6caeabb64fcce315b1bf7911439eb1edbf8088"
+      sha256 "3d51bc0445fd668934b63d101ed307c4e89e5294bbcc5fdddc03fa024d366b48"
     else
       url "https://veyndnex.com/downloads/v#{version}/nex-engine_linux_amd64.tar.gz"
-      sha256 "3207028be126c94c0ee46c619aa28d52c5b6fcdb4929f46c9087fa0ea40638ff"
+      sha256 "768a169c646595161a966e6733221d910ce163723383949076138451323d9c9a"
     end
   end
 
