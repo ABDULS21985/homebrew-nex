@@ -2,7 +2,7 @@
 
 Official Homebrew tap for **NexEngine** CLI (`nex`, `nexctl`, and Linux `nexd`) and **Nex Desktop** (native macOS Apple Virtualization.framework runtime).
 
-> **Maturity Notice:** NexEngine Core is currently **Core (Beta)** (`v0.9.0-beta.3`, `f424453`; `22/22` `beta`, `0` `experimental`). Nex Desktop is `v0.10.0-native.11` (Apple-notarized Universal `.dmg`, macOS 13 Ventura+). Formal GA subsystems: `0`. See the [Stability Matrix](https://docs.veyndnex.com/reference/stability-matrix/) for exact subsystem status.
+> **Maturity Notice:** NexEngine Core is currently **Core (Beta)** (`v0.9.0-beta.4`, `89cbb8f`; Wave 4 QA 9.5 / 10.0 GO (9.53); `22/22` `beta`, `0` `experimental`). Nex Desktop is `v0.10.0-native.11` (Apple-notarized Universal `.dmg`, macOS 13 Ventura+). Formal GA subsystems: `0`. See the [Stability Matrix](https://docs.veyndnex.com/reference/stability-matrix/) for exact subsystem status.
 
 ## Quick Install
 
@@ -36,7 +36,7 @@ brew upgrade --cask nex-desktop
 
 All SHA-256 checksums are pinned directly from the immutable release manifest:
 
-- Release manifest: <https://veyndnex.com/downloads/v0.9.0-beta.3/checksums.txt>
+- Release manifest: <https://veyndnex.com/downloads/v0.9.0-beta.4/checksums.txt>
 - Latest channel JSON: <https://veyndnex.com/downloads/latest/latest.json>
 
 ## Links & Community
