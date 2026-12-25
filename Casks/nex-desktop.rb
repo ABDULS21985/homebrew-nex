@@ -7,7 +7,7 @@ cask "nex-desktop" do
   desc "Native macOS Apple Virtualization.framework desktop runtime for NexEngine"
   homepage "https://docs.veyndnex.com/desktop"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Nex Desktop.app"
 
