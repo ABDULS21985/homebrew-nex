@@ -1,6 +1,6 @@
 cask "nex-desktop" do
-  version "0.10.0-native.13"
-  sha256 "e7f410642e45cda81df2047641a8123fef38ca8e90dc333ff7d1562f185e1f6a"
+  version "0.10.0-native.14"
+  sha256 "860d9650928ba5a3b354b58250b3f235154f36a7a049cc1b12d90369aca9b432"
 
   url "https://veyndnex.com/downloads/v0.9.0-beta.4/NexDesktop-#{version}-universal.dmg"
   name "Nex Desktop"
